@@ -134,6 +134,11 @@ const test = (name, method) => {
 
 			expect(method(source)).to.deep.equal(result);
 		});
+
+		it('should handle windows style newlines', function() {
+			const source = getText().replace(/\n/g, '\r\n');
+			expect(method(source)).to.deep.equal(getResult());
+		});
 	});
 };
 

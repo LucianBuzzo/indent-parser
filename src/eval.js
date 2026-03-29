@@ -9,7 +9,7 @@ const makeNodeString = (title = null) =>
 	`{ title: ${title}, isRoot: ${title === null}, children: [`;
 
 var parse = (src) => {
-	const expression = src.split(/\n/)
+	const expression = src.split(/\r?\n/)
 		.reduce((exp, line, i, lines) =>
 			exp +
 			makeNodeString(`'${line.trimLeft()}'`) +
