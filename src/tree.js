@@ -23,7 +23,7 @@ class Node {
 }
 
 const parse = function(src) {
-	const feed = src.split(/\n/)
+	const feed = src.split(/\r?\n/)
 		.map(line => ({
 			title: line.replace(/^\s+/, ''),
 			depth: numTabs(line)

@@ -22,7 +22,7 @@ const transform = ([{ title, depth }, ...rest], tree = makeNode()) =>
 		tree;
 
 const parse = function(src) {
-	const feed = src.split(/\n/)
+	const feed = src.split(/\r?\n/)
 		.map(line => ({
 			title: line.trimLeft(),
 			depth: numTabs(line)
