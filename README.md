@@ -1,7 +1,7 @@
 Indent parser
 ---
 
-[![Build Status](https://travis-ci.org/LucianBuzzo/indent-parser.svg?branch=master)](https://travis-ci.org/LucianBuzzo/indent-parser)
+[![CI](https://github.com/LucianBuzzo/indent-parser/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/LucianBuzzo/indent-parser/actions/workflows/ci.yml)
 
 An excercise in building parsers that can parse yaml-esque documents into objects.
 
